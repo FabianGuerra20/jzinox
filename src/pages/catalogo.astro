@@ -1,4 +1,5 @@
 ---
+import Icon from "../components/Icon.astro";
 import Layout from "../layouts/Layout.astro";
 import WhatsAppIcon from "../components/WhatsAppIcon.astro";
 import { catalog, catalogCategories } from "../data/catalog.js";
@@ -117,11 +118,11 @@ const groups = catalogCategories
 												{photosOf(item).length > 1 && (
 													<div class="pcard__nav">
 														<button type="button" class="pcard__step" data-step="-1" aria-label={`Foto anterior de ${item.name}`}>
-															<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg>
+															<Icon name="chevron-left" />
 														</button>
 														<span class="pcard__count" data-count>1 / {photosOf(item).length}</span>
 														<button type="button" class="pcard__step" data-step="1" aria-label={`Foto siguiente de ${item.name}`}>
-															<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg>
+															<Icon name="chevron-right" />
 														</button>
 													</div>
 												)}
@@ -496,9 +497,6 @@ const groups = catalogCategories
 	}
 
 	.pcard__step svg {
-		fill: none;
-		stroke: currentColor;
-		stroke-width: 1.6;
 		transition: transform 0.12s var(--ease-out);
 	}
 

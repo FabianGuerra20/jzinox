@@ -1,4 +1,5 @@
 ---
+import Icon from "../components/Icon.astro";
 import Layout from "../layouts/Layout.astro";
 import WhatsAppIcon from "../components/WhatsAppIcon.astro";
 import MediaPair from "../components/MediaPair.astro";
@@ -43,9 +44,7 @@ const mediaOf = (service) => service.media ?? mainServices.find((main) => main.s
 									<p>{service.summary}</p>
 									<a href={service.href} class="arrow-link link-press">
 										{service.linkLabel}
-										<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-											<path d="M5 12h14M13 6l6 6-6 6" />
-										</svg>
+										<Icon name="arrow-right" size={16} />
 									</a>
 								</div>
 							) : (

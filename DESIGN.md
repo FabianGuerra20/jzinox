@@ -330,6 +330,10 @@ esquinas redondeadas y su propia tipografía, y sería el único radio del sitio
 
 ---
 
+### Íconos
+
+Un solo pack, Bootstrap Icons (licencia MIT, en `LICENSES/bootstrap-icons.txt`), en la grilla de 16 px y rellenos con `currentColor`. Se usan a través de `Icon.astro` y de sus envoltorios `WhatsAppIcon.astro` e `InstagramIcon.astro`; los trazados viven en `src/data/icons.js`. Se unificó para que los tres sitios (JZ INOX, Liss y Wedding Complements) compartan pack y se lean igual en el código. Los íconos de trazo anteriores (flechas, pausa, play, cerrar) se reemplazaron por sus equivalentes rellenos; el check animado de `/gracias` se mantiene propio porque dibuja su trazo.
+
 ## 7. La firma: medios enmarcados
 
 ```css
