@@ -67,7 +67,7 @@ const logo = "/img/logo-jzinox.webp";
     <a href={ctaHref} class="btn btn--primary header__cta header__cta--mobile">{navCta.label}</a>
   </nav>
 
-  <a href={ctaHref} class="btn btn--outline header__cta header__cta--desktop">{navCta.label}</a>
+  <a href={ctaHref} class="btn btn--primary header__cta header__cta--desktop">{navCta.label}</a>
 
   <label for="nav-toggle" class="header__scrim" aria-hidden="true"></label>
 </header>
@@ -176,6 +176,10 @@ const logo = "/img/logo-jzinox.webp";
 
   .header__cta {
     white-space: nowrap;
+  }
+
+  .header__cta--desktop {
+    border-color: rgb(255 255 255 / 0.7);
   }
 
   .header__toggle-input {
